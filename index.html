@@ -694,6 +694,142 @@
         justify-content: center;
       }
     }
+
+    /* Heliopolis customer reviews — two fixed, responsive rows */
+    .hp-customer-reviews {
+      padding: 3.5rem 1rem;
+      background: var(--bg-page);
+      border-top: 1px solid var(--border-soft);
+      scroll-margin-top: 100px;
+    }
+    .hp-customer-reviews .hp-review-inner {
+      max-width: 72rem;
+      margin: 0 auto;
+    }
+    .hp-customer-reviews .hp-review-header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .hp-customer-reviews .hp-review-header h2 {
+      color: var(--primary);
+      font-size: clamp(1.35rem, 3vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.4;
+    }
+    .hp-customer-reviews .hp-review-summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 1.25rem;
+      border-radius: 16px;
+      background: #fff;
+      border: 1px solid var(--border-soft);
+      margin-bottom: 1.25rem;
+    }
+    .hp-customer-reviews .hp-review-score {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .65rem;
+    }
+    .hp-customer-reviews .hp-review-score strong {
+      font-size: 1.75rem;
+      font-weight: 900;
+      line-height: 1;
+      color: var(--primary);
+    }
+    .hp-customer-reviews .hp-review-stars {
+      color: #a15c00;
+      font-size: 1.15rem;
+      line-height: 1.4;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+    .hp-customer-reviews .hp-review-caption {
+      color: #64748b;
+      font-size: .82rem;
+      font-weight: 600;
+    }
+    .hp-customer-reviews .hp-review-map-link {
+      color: #0077b6;
+      font-size: .9rem;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .hp-customer-reviews .hp-review-map-link:focus-visible {
+      outline: 3px solid #0077b6;
+      outline-offset: 4px;
+    }
+    .hp-customer-reviews .hp-review-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 1rem;
+    }
+    .hp-customer-reviews .hp-review-card {
+      box-sizing: border-box;
+      flex: 0 0 calc((100% - 2rem) / 3);
+      min-width: 0;
+      min-height: 180px;
+      padding: 1.25rem;
+      background: #fff;
+      border: 1px solid var(--border-soft);
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(15,23,42,.05);
+      display: flex;
+      flex-direction: column;
+      gap: .65rem;
+    }
+    .hp-customer-reviews .hp-review-person {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      min-width: 0;
+    }
+    .hp-customer-reviews .hp-review-avatar {
+      display: grid;
+      place-items: center;
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #e0f2fe;
+      color: #0077b6;
+      font-size: .85rem;
+      font-weight: 800;
+    }
+    .hp-customer-reviews .hp-review-person strong {
+      color: var(--primary);
+      font-size: 1rem;
+      font-weight: 800;
+      overflow-wrap: anywhere;
+    }
+    .hp-customer-reviews .hp-review-text {
+      margin: 0;
+      color: #334155;
+      font-size: .95rem;
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+    }
+    .hp-customer-reviews .hp-review-footer {
+      text-align: center;
+      margin-top: 1.25rem;
+    }
+    @media (max-width: 900px) {
+      .hp-customer-reviews .hp-review-card {
+        flex-basis: calc((100% - 1rem) / 2);
+      }
+    }
+    @media (max-width: 600px) {
+      .hp-customer-reviews { padding: 2rem 1rem; }
+      .hp-customer-reviews .hp-review-card { flex-basis: 100%; }
+      .hp-customer-reviews .hp-review-summary { padding: .9rem; }
+    }
+
   </style>
 
   <script type="application/ld+json">
@@ -2614,6 +2750,82 @@
 
       </div>
     </section>
+
+
+  <!-- Customer Reviews — public Google Maps review excerpts -->
+  <section id="customer-reviews-section" class="hp-customer-reviews" aria-labelledby="hp-review-title">
+    <div class="hp-review-inner">
+      <div class="hp-review-header">
+        <h2 id="hp-review-title">تقييمات وآراء عملاء مركز صيانة الأجهزة المنزلية بمصر الجديدة</h2>
+      </div>
+      <div class="hp-review-summary">
+        <div class="hp-review-score">
+          <strong dir="ltr">5.0</strong>
+          <span class="hp-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</span>
+          <span class="hp-review-caption">من 5 مراجعات على خرائط Google</span>
+        </div>
+        <a class="hp-review-map-link" href="https://www.google.com/maps?cid=7856717748330395793" target="_blank" rel="noopener noreferrer">عرض جميع المراجعات على Google ←</a>
+      </div>
+      <div class="hp-review-grid" aria-label="مراجعات عملاء مركز صيانة الأجهزة المنزلية بمصر الجديدة">
+        <article class="hp-review-card">
+          <div class="hp-review-person">
+            <span class="hp-review-avatar" aria-hidden="true" dir="ltr">HO</span>
+            <div>
+              <strong dir="auto">Hoda Omar</strong>
+              <p class="hp-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="hp-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="hp-review-text">… الفني جه في نفس اليوم …</p>
+        </article>
+        <article class="hp-review-card">
+          <div class="hp-review-person">
+            <span class="hp-review-avatar" aria-hidden="true" dir="ltr">MF</span>
+            <div>
+              <strong dir="auto">Mohamed Fouad</strong>
+              <p class="hp-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="hp-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="hp-review-text">… محترم في مواعيد جدا شكرا</p>
+        </article>
+        <article class="hp-review-card">
+          <div class="hp-review-person">
+            <span class="hp-review-avatar" aria-hidden="true" dir="ltr">OF</span>
+            <div>
+              <strong dir="auto">omar fouad</strong>
+              <p class="hp-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="hp-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="hp-review-text">… ومتابعه بعد الإصلاح …</p>
+        </article>
+        <article class="hp-review-card">
+          <div class="hp-review-person">
+            <span class="hp-review-avatar" aria-hidden="true" dir="ltr">م ع</span>
+            <div>
+              <strong dir="auto">محمود عواض</strong>
+              <p class="hp-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="hp-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="hp-review-text">… معاملة ممتازة جدا والأسعار مناسبة …</p>
+        </article>
+        <article class="hp-review-card">
+          <div class="hp-review-person">
+            <span class="hp-review-avatar" aria-hidden="true" dir="ltr">RM</span>
+            <div>
+              <strong dir="auto">Rasha Moktar</strong>
+              <p class="hp-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="hp-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="hp-review-text">… دقه في العمل مواعيد محترمه …</p>
+        </article>
+      </div>
+      <p class="hp-review-footer hp-review-caption">5 مقتطفات من المراجعات • تم الاطلاع في 23 ديسمبر 2026</p>
+    </div>
+  </section>
 
     <!-- Service Areas -->
     <section class="areas-covered">
